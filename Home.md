@@ -2,7 +2,7 @@
 
 <img src="https://github.com/orlof/docs/blob/main/gfx/helicopter.png?raw=true" width="400">
 
-The Skyfury Attack Helicopter is a formidable asset, designed for precision and agility in combat. With its sleek design and advanced weaponry, the Skyfury is incredibly effective for rapid strikes and quick evasions. Its armament includes a high-velocity projectile system, capable of destroying tanks with 5 to 10 hits.
+The Skyfury Attack Helicopter is a formidable asset, designed for precision and agility in combat. With its sleek design and advanced weaponry, the Skyfury is incredibly effective for rapid strikes and quick evasions. Its armament includes a high-velocity projectile system, capable of destroying tanks.
 
 This helicopter is ideal for a balance between maneuverability and firepower, providing a tactical advantage in various combat scenarios.
 
