@@ -1,4 +1,3 @@
-# Skyfury
 
 <img width="512" alt="image" src="https://github.com/orlof/docs/assets/1869202/56fe7432-86b7-4a7f-af13-85f1f67ac0c8">
 
