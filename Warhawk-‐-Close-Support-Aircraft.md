@@ -1,5 +1,3 @@
-# Warhawk
-## Close Support Aircraft
 
 <img width="509" alt="image" src="https://github.com/orlof/docs/assets/1869202/f13df5d5-59e6-43dc-ba35-695d4433682a">
 
