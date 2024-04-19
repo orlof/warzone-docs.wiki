@@ -11,6 +11,7 @@ Ideal for sustained combat engagements where durability can trump speed, the War
 | :--- | ---: |
 | Armor | 120 |
 | Speed | 256 |
+| Fuel Consumption | Slow: 8, Standard: 16, After Burner: 32 |
 | Turn Time | 5.5 seconds |
 | Gun Range | 30,720 |
 | Projectile Velocity | 768 |
