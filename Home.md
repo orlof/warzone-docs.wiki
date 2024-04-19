@@ -4,7 +4,7 @@
 
 ## Introduction
 
-Welcome to Warzone, the intense two-player strategy game with exhilarating action sequences that will test your tactical and combat skills on the battlefield. Ensure your Commodore 64 is ready for action and brace yourself for warfare on digital grounds!
+Welcome to Warzone, the intense two-player strategy game with exhilarating action sequences that will test your tactical and combat skills on the battlefield. Ensure your Commodore 64 is ready for action and brace yourself for warfare on digital grounds against your friends!
 
 ## System Requirements
 
