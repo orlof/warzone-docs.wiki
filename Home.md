@@ -49,8 +49,8 @@ Fusion mode combines strategy mode and combat mode so that outcome of each battl
 
 Each type of vehicle has unique characteristics that affect gameplay:
 
-* [Tank](tank)
-* [Helicoptr](Helicopter)
+* [Tank](https://github.com/orlof/docs/wiki/Skyfury-%E2%80%90-Attack-Helicopter)
+* [Helicoptr](https://github.com/orlof/docs/wiki/Skyfury-%E2%80%90-Attack-Helicopter)
 * [Plane](Plane)
 
 ## Starting the Game
