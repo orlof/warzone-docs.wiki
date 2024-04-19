@@ -5,6 +5,8 @@ The Vanguard Main Battle Tank is a powerhouse on the battlefield, built for dura
 
 This tank is perfect for players seeking a balance between formidable defense and striking power, offering strategic superiority in diverse combat situations. The Vanguard's design prioritizes resilience and offensive capability, making it a critical asset in any military confrontation.
 
+### Technical
+
 | Type | Main Battle Tank |
 | :--- | ---: |
 | Armor | 250 |
@@ -13,6 +15,14 @@ This tank is perfect for players seeking a balance between formidable defense an
 | Gun Range | 41,000 |
 | Projectile Velocity | 512 |
 | Damage | 15-90 |
+
+### Controller
+
+- Left rotates tank to counter clockwise
+- Right rotates tank to clockwise
+- Up makes your tank go forward
+- Down makes your tank go backward
+- Fire button fires the cannon
 
 ## The Vanguard's Stand at the Siege of Stone Valley
 
