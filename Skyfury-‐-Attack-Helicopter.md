@@ -11,6 +11,7 @@ This helicopter is ideal for a balance between maneuverability and firepower, pr
 | :--- | ---: |
 | Armor | 90 |
 | Speed | 160 |
+| Fuel Consumption | Stationary: 8, Moving: 16 |
 | Turn Time | 2.0 seconds |
 | Gun Range | 19200 |
 | Projectile Velocity | 762 |
