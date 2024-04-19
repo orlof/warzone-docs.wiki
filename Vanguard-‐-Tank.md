@@ -1,6 +1,8 @@
 # Vanguard
 ## Main Battle Tank
 
+<img width="514" alt="image" src="https://github.com/orlof/docs/assets/1869202/328c1003-8586-4944-83da-e8e6064d9c90">
+
 The Vanguard Main Battle Tank is a powerhouse on the battlefield, built for durability and firepower. With its robust armor and potent weapons system, the Vanguard excels in ground engagements, capable of withstanding severe attacks while delivering devastating blows to enemy forces. Its main armament features a high-caliber projectile system designed to penetrate enemy defenses effectively.
 
 This tank is perfect for players seeking a balance between formidable defense and striking power, offering strategic superiority in diverse combat situations. The Vanguard's design prioritizes resilience and offensive capability, making it a critical asset in any military confrontation.
@@ -15,6 +17,8 @@ This tank is perfect for players seeking a balance between formidable defense an
 | Damage | 15-90 |
 
 ## The Vanguard's Stand at the Siege of Stone Valley
+
+<img width="512" alt="image" src="https://github.com/orlof/docs/assets/1869202/a5a1d0f3-47d9-4fee-98b1-9e7b5e6f0914">
 
 In the year 2045, the same year as the Battle of Red Cliffs, the continent of Eldoria witnessed another significant engagement: the Siege of Stone Valley. This battle was crucial for control over the resource-rich southern territories, and it showcased the pivotal role of ground forces, particularly the Vanguard Main Battle Tanks.
 
