@@ -1,6 +1,6 @@
 # Skyfury
 
-![image](https://github.com/orlof/docs/assets/1869202/83311d0e-e70b-4509-8fca-3517ef6a17e2)
+<img width="512" alt="image" src="https://github.com/orlof/docs/assets/1869202/56fe7432-86b7-4a7f-af13-85f1f67ac0c8">
 
 The Skyfury Attack Helicopter is a formidable asset, designed for precision and agility in combat. With its sleek design and advanced weaponry, the Skyfury is incredibly effective for rapid strikes and quick evasions. Its armament includes a high-velocity projectile system, capable of destroying tanks.
 
@@ -17,7 +17,7 @@ This helicopter is ideal for a balance between maneuverability and firepower, pr
 
 # The Skyfury's Dominance in the Battle of Red Cliffs
 
-![image](https://github.com/orlof/docs/assets/1869202/4f407099-4373-471f-85d7-093ad8764329)
+<img width="511" alt="image" src="https://github.com/orlof/docs/assets/1869202/618caac4-fb3f-495f-a863-46852ca8e5bd">
 
 In the year 2045, amidst the sprawling conflict across the Eldoria, the Skyfury Attack Helicopter emerged as a game-changer during the pivotal Battle of Red Cliffs. This battle, known for its harsh terrain and strategic importance, was critical in determining the control of the continent’s central regions.
 
