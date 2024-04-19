@@ -5,6 +5,8 @@ The Skyfury Attack Helicopter is a formidable asset, designed for precision and 
 
 This helicopter is ideal for a balance between maneuverability and firepower, providing a tactical advantage in various combat scenarios.
 
+### Technical
+
 | Type | Attack Helicopter |
 | :--- | ---: |
 | Armor | 90 |
@@ -13,6 +15,11 @@ This helicopter is ideal for a balance between maneuverability and firepower, pr
 | Gun Range | 19200 |
 | Projectile Velocity | 762 |
 | Damage | 25-60 |
+
+### Control
+
+- Use joystick to move helicopter to desired direction
+- Use Fire to shoot
 
 ## The Skyfury's Dominance in the Battle of Red Cliffs
 
