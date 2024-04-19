@@ -14,7 +14,7 @@ Ideal for sustained combat engagements where durability can trump speed, the War
 | Projectile Velocity | 768 |
 | Damage | 35-90 |
 
-The Warhawk's Triumph at the Battle of Iron Pass
+# The Warhawk's Triumph at the Battle of Iron Pass
 
 <img width="512" alt="image" src="https://github.com/orlof/docs/assets/1869202/e7d07730-7c15-4a26-b690-1c501c3256c9">
 
