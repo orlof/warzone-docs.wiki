@@ -5,6 +5,8 @@ The Warhawk Close Air Support Fighter is a robust aircraft, designed with a focu
 
 Ideal for sustained combat engagements where durability can trump speed, the Warhawk excels in delivering sustained offensive firepower. Its design prioritizes survivability and lethality, enabling it to operate effectively under heavy fire and against well-defended targets. The Warhawk's role in achieving air superiority and supporting ground operations is vital, offering a blend of force and protection that is essential for modern aerial warfare strategies.
 
+### Technical
+
 | Type | Close Air Support |
 | :--- | ---: |
 | Armor | 120 |
@@ -13,6 +15,14 @@ Ideal for sustained combat engagements where durability can trump speed, the War
 | Gun Range | 30,720 |
 | Projectile Velocity | 768 |
 | Damage | 35-90 |
+
+### Controller
+
+- Up makes the aircraft fly at maximum speed
+- Down makes the aircraft fly at minimum speed
+- Left rotates the plane counter clockwise
+- Right rotates the plane clockwise
+- Fire engages target with the aircrafts missile system
 
 ## The Warhawk's Triumph at the Battle of Iron Pass
 
