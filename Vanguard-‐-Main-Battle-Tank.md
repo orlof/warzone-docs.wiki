@@ -1,5 +1,3 @@
-# Vanguard
-## Main Battle Tank
 
 <img width="514" alt="image" src="https://github.com/orlof/docs/assets/1869202/328c1003-8586-4944-83da-e8e6064d9c90">
 
