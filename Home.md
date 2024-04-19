@@ -23,8 +23,8 @@ Upon loading Warzone, you can select one of three thrilling modes: Combat, Fusio
 <img width="617" alt="image" src="https://github.com/orlof/docs/assets/1869202/03875a9f-c695-4ffd-8616-691a0a5506ae">
 
 - **Objective**: Destroy the opposing player while ensuring your survival.
-- **Gameplay**: Choose from three types of vehicles—Tank, Helicopter, or Fighter—and engage in battle on a randomly generated map.
-- **End Game**: A vehicle is considered destroyed if its hit points drop to 0 or it runs out of fuel. Hit points can be lost due to enemy fire or if your crew's morale falls to zero.
+- **Gameplay**: Choose from three types of vehicles: Tank, Helicopter or Aircraft, and engage in battle on a randomly generated map.
+- **End Game**: A vehicle is destroyed if its hit points drop to 0 or it runs out of fuel. Hit points can be lost due to enemy fire or if your crew's morale falls to zero.
 
 ### Strategy Mode
 
