@@ -14,7 +14,7 @@ This helicopter is ideal for a balance between maneuverability and firepower, pr
 | Projectile Velocity | 762 |
 | Damage | 25-60 |
 
-# The Skyfury's Dominance in the Battle of Red Cliffs
+## The Skyfury's Dominance in the Battle of Red Cliffs
 
 <img width="511" alt="image" src="https://github.com/orlof/docs/assets/1869202/618caac4-fb3f-495f-a863-46852ca8e5bd">
 
