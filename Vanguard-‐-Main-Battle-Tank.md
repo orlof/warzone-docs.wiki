@@ -11,6 +11,7 @@ This tank is perfect for players seeking a balance between formidable defense an
 | :--- | ---: |
 | Armor | 250 |
 | Speed | 120 |
+| Fuel Consumption | Stationary: 8, Moving: 16 |
 | Turn Time | 4.1 seconds |
 | Gun Range | 41,000 |
 | Projectile Velocity | 512 |
