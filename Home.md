@@ -55,16 +55,11 @@ Each type of vehicle has unique characteristics that affect gameplay:
 
 ## Starting the Game
 
-1. **Loading**: Insert the Warzone game disk into your 1541 drive and turn on your Commodore 64.
-2. **Controller Setup**: Connect the joysticks.
-3. **Game Selection**: Use the joystick to select your desired game mode from the main menu.
-
-## Gameplay Tips
-
-- **Strategize**: Plan your moves considering the strengths and weaknesses of your vehicles relative to the enemy's.
-- **Conserve Resources**: Manage your vehicle's fuel and hit points wisely.
-- **Factory Advantage**: Protect your factories while targeting the enemy's to cut off their reinforcements.
+1. Insert the Warzone game disk into your 1541 drive and type `LOAD "*",8,1`
+2. Use the joystick to select your desired game mode from the main menu
 
 ## Conclusion
 
-Warzone for the Commodore 64 offers a blend of strategic planning and fast-paced combat. Mastering both elements is key to defeating your opponent and ruling the digital battlefield. Gear up, strategize, and engage in the ultimate war of wits and reflexes! Happy gaming!
+Warzone for the Commodore 64 offers a blend of strategic planning and action filled combat. Mastering both elements is key to defeating your opponent and ruling the digital battlefield. Gear up, strategize, and engage in the ultimate war of wits and reflexes! 
+
+Happy gaming!
