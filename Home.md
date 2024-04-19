@@ -51,7 +51,7 @@ Each type of vehicle has unique characteristics that affect gameplay:
 
 * [Tank](https://github.com/orlof/docs/wiki/Vanguard-%E2%80%90-Main-Battle-Tank)
 * [Helicoptr](https://github.com/orlof/docs/wiki/Skyfury-%E2%80%90-Attack-Helicopter)
-* [Plane](Plane)
+* [Plane](https://github.com/orlof/docs/wiki/Warhawk-%E2%80%90-Close-Support-Aircraft)
 
 ## Starting the Game
 
