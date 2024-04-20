@@ -26,7 +26,7 @@ This helicopter is ideal for a balance between maneuverability and firepower, pr
 
 <img width="511" alt="image" src="https://github.com/orlof/docs/assets/1869202/618caac4-fb3f-495f-a863-46852ca8e5bd">
 
-In the year 2045, amidst the sprawling conflict across the Eldoria, the Skyfury Attack Helicopter emerged as a game-changer during the pivotal Battle of Red Cliffs. This battle, known for its harsh terrain and strategic importance, was critical in determining the control of the continent’s central regions.
+After several weeks of intense conflict across the Eldoria, the Skyfury Attack Helicopter emerged as a game-changer during the pivotal Battle of Red Cliffs. This battle, known for its harsh terrain and strategic importance, was critical in determining the control of the continent’s central regions.
 
 As dawn broke on the D-day of the battle, the Blue and Red forces were at a standoff, with the Red forces entrenched in the rugged cliffs that dominated the landscape. The Blue commanders realized that a ground assault would be costly due to the enemy’s elevated position and heavy fortifications. Thus, they turned to their newly acquired fleet of Skyfury helicopters, hoping that their superior speed and agility would provide the necessary edge.
 
