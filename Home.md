@@ -14,6 +14,11 @@ Welcome to Warzone, the intense two-player strategy game with exhilarating actio
 
 Works also with VICE, THE-C64 (_AD flag recommended) and SD2IEC devices.
 
+## Starting the Game
+
+1. Insert the Warzone game disk into your 1541 drive and type `LOAD "*",8,1`
+2. Use the joystick to select your desired game mode from the main menu
+
 ## Game Modes
 
 Upon loading Warzone, you can select one of three thrilling modes: Combat, Fusion, or Tactic. Each offers a unique way to experience the game:
@@ -59,11 +64,6 @@ Each type of vehicle has unique characteristics that affect gameplay:
 * [Tank](https://github.com/orlof/docs/wiki/Vanguard-%E2%80%90-Main-Battle-Tank)
 * [Helicoptr](https://github.com/orlof/docs/wiki/Skyfury-%E2%80%90-Attack-Helicopter)
 * [Plane](https://github.com/orlof/docs/wiki/Warhawk-%E2%80%90-Close-Support-Aircraft)
-
-## Starting the Game
-
-1. Insert the Warzone game disk into your 1541 drive and type `LOAD "*",8,1`
-2. Use the joystick to select your desired game mode from the main menu
 
 ## Conclusion
 
