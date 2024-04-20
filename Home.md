@@ -22,9 +22,16 @@ Upon loading Warzone, you can select one of three thrilling modes: Combat, Fusio
 
 <img width="617" alt="image" src="https://github.com/orlof/docs/assets/1869202/03875a9f-c695-4ffd-8616-691a0a5506ae">
 
-- **Objective**: Destroy the opposing player while ensuring your survival.
-- **Gameplay**: Choose from three types of vehicles: Tank, Helicopter or Aircraft, and engage in battle on a randomly generated map.
-- **End Game**: A vehicle is destroyed if its hit points drop to 0 or it runs out of fuel. Hit points can be lost due to enemy fire or if your crew's morale falls to zero.
+Goal in Combat Mode is to eliminate the opposing player's vehicle while ensuring the survival of your own.
+
+At the start of each round, players choose from three types of vehicles—Tank, Helicopter, or Fighter. Each type of vehicle offers unique advantages and is suited for different combat strategies. Engage in battle on a dynamically generated map, where terrain may influence your tactical decisions.
+
+During gameplay, players must keep an eye on the three crucial meters displayed at the bottom of the screen for each vehicle:
+ - **Hit Points (HP)**: Indicates the remaining durability of your vehicle. The vehicle is destroyed if its hit points are depleted to zero. Damage can occur from enemy fire or from internal morale breakdowns.
+ - **Morale (MO)**: Represents the crew's combat effectiveness. Morale decreases when your vehicle is facing away from the enemy, and increases when facing towards the enemy. A morale meter dropping to zero can cause additional damage to your vehicle, reflecting disorganized or panicked crew actions.
+ - **Fuel (FU)**: All vehicles continuously consume fuel, but the rate varies. Faster movements or engaging in combat accelerates fuel consumption. Tanks consume less fuel when stationary compared to moving. If a vehicle's fuel meter empties, it is considered destroyed due to operational failure.
+
+The round concludes when one player's vehicle is either destroyed—due to loss of all hit points, running out of fuel, or severe morale degradation. Strategic positioning and managing your vehicle's resources are key to surviving and winning in Combat Mode.
 
 ### Strategy Mode
 
