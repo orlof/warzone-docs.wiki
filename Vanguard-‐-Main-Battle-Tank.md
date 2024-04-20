@@ -29,7 +29,7 @@ This tank is perfect for players seeking a balance between formidable defense an
 
 <img width="512" alt="image" src="https://github.com/orlof/docs/assets/1869202/a5a1d0f3-47d9-4fee-98b1-9e7b5e6f0914">
 
-In the year 2045, the same year as the Battle of Red Cliffs, the continent of Eldoria witnessed another significant engagement: the Siege of Stone Valley. This battle was crucial for control over the resource-rich southern territories, and it showcased the pivotal role of ground forces, particularly the Vanguard Main Battle Tanks.
+During the first days of the conflict, the continent of Eldoria witnessed a significant engagement: the Siege of Stone Valley. This battle was crucial for control over the resource-rich southern territories, and it showcased the pivotal role of ground forces, particularly the Vanguard Main Battle Tanks.
 
 As dusk settled over Stone Valley, a strategic chokepoint surrounded by dense forests and steep hills, the Blue forces prepared for the impending assault by the Red army. Knowing the valley's importance, the Red commanders had amassed a sizable force, including heavy artillery, aiming to break through the Blue defenses in one swift campaign.
 
