@@ -2,7 +2,7 @@ The ongoing conflict between the Blue and Red nations is rooted in the dissoluti
 
 ## The Split of the Great Empire
 
-The remnants of the Great Empire were divided by two dominant ideologies. The Blue faction aimed to create a welfare state with extensive public services and civil rights. Conversely, the Red faction embraced conservative social values and prioritizing individual freedom.
+The remnants of the Great Empire were divided to two dominant ideologies. The Blue faction aimed to create a welfare state with extensive public services while the Red faction embraced conservative values and prioritised individual freedom.
 
 ## The Discovery of the Great Divide
 
