@@ -4,7 +4,7 @@
 
 ## Introduction
 
-Welcome to Warzone, the intense two-player strategy game with exhilarating action sequences that will test your tactical and combat skills on the battlefield. Ensure your Commodore 64 is ready for action and brace yourself for warfare on digital grounds against your friends!
+Welcome to Warzone, the intense two-player strategy game with action sequences that will test your tactical and combat skills on the battlefield. Ensure your Commodore 64 is ready for action and brace yourself for warfare on digital grounds against your friends!
 
 ## System Requirements
 
@@ -21,7 +21,7 @@ Works also with VICE, THE-C64 (_AD flag recommended) and SD2IEC devices.
 
 ## Game Modes
 
-Upon loading Warzone, you can select one of three thrilling modes: Combat, Fusion, or Tactic. Each offers a unique way to experience the game:
+Upon loading Warzone, you can select one of three modes: Combat, Fusion, or Tactic. Each offers a unique way to experience the game.
 
 ### Combat Mode
 
