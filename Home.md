@@ -50,12 +50,12 @@ The round concludes when one player's vehicle is either destroyed—due to loss 
 - **Factories**: Each player starts with four factories that produce new vehicles (one helicopter, one plane, and two tanks). Destroying an enemy's factory stops their production of that vehicle type.
 - **Objective**: The ultimate goal is to destroy all enemy factories and then their headquarters.
 - **Map Movement Restrictions**:
-  - Helicopters and planes can move anywhere except enemy artillery.
-  - Tanks cannot move through full water, forests, or enemy artillery.
+  - Helicopters and planes can move anywhere except enemy bunkers.
+  - Tanks cannot move through full water, forests, or enemy bunkers.
 
 ### Fusion Mode
 
-Fusion mode combines strategy mode and combat mode so that outcome of each battle is defined in intense Combat-mode action. 
+Fusion mode combines strategy mode and combat mode so that outcome of each battle in strategy map is defined in intense Combat-mode action. 
 
 ## Vehicles
 
