@@ -29,7 +29,7 @@ Ideal for sustained combat engagements where durability can trump speed, the War
 
 <img width="512" alt="image" src="https://github.com/orlof/docs/assets/1869202/e7d07730-7c15-4a26-b690-1c501c3256c9">
 
-In the pivotal year of 2045, as the continent of Eldoria was embroiled in widespread conflict, the Battle of Iron Pass emerged as a decisive aerial encounter. This battle was crucial for the Red forces, who were determined to control the strategic air and supply routes of the northern territories.
+In the first year of full scale war the Battle of Iron Pass emerged as a decisive aerial encounter. This battle was crucial for the Red forces, who were determined to control the strategic air and supply routes of the northern territories.
 
 Armed with their fleet of Warhawk Close Air Support Fighters, the Red forces prepared to confront the Blue forces, who were utilizing a combination of agile helicopters and heavily armored tanks to defend the pass. Despite the Warhawks' lack of agility compared to the Blue's helicopters, their heavy armor and superior missile capabilities positioned them as formidable adversaries.
 
@@ -37,7 +37,7 @@ As the first light of dawn broke over the battlefield, the Blue helicopters and 
 
 Throughout the battle, the Warhawks exploited their robust missile systems to counter the mobility of the Blue helicopters and the resilience of the tanks. Each missile launch was meticulously planned, targeting the most threatening Blue units and disrupting their formations. The heavy armor of the Warhawks allowed them to withstand counterattacks from ground-based weaponry, maintaining their offensive posture.
 
-A critical moment occurred when a group of Warhawks executed a strategic bombing on the Blue's central ammunition depot. The resulting explosion not only crippled the Blue's logistical support but also sowed chaos among their ranks. With their supply lines disrupted and key units lost in the blast, the Blue forces' ability to sustain their defense rapidly diminished.
+A critical moment occurred when a group of Warhawks executed a strategic bombing on the Blue's tank factory. The resulting explosion not only crippled the Blue's logistical support but also sowed chaos among their ranks. With their supply lines disrupted and key units lost in the blast, the Blue forces' ability to sustain their defense rapidly diminished.
 
 As the battle progressed, the enduring strength of the Red Warhawks became apparent. They continued to dominate the airspace over Iron Pass, providing crucial support to Red ground troops advancing below. Their relentless assaults ensured that no effective counterattack could be mounted by the beleaguered Blue forces.
 
